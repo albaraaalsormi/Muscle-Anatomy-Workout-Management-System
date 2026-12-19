@@ -1,0 +1,39 @@
+Command: php tests/db-connection-test.php
+Environment: PHP 8.3.37 CLI, MariaDB 11.4.4 (sql_mode ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,...), Windows 11
+
+MuscleTech – database connection test (2026-12-11 22:10:11)
+------------------------------------------------------------
+PHP version        : 8.3.37
+mysqli extension   : loaded
+Host / port / DB   : 127.0.0.1:3307 / muscletech
+Connected          : yes
+Server version     : 11.4.4-MariaDB
+Connection charset : utf8mb4
+Tables             : 22
+Foreign keys       : 28
+------------------------------------------------------------
+  completed_exercises                 0 rows
+  equipment                          10 rows
+  exercises                         143 rows
+  exercise_categories                 7 rows
+  exercise_secondary_muscles        285 rows
+  login_attempts                      0 rows
+  mobility_routines                   5 rows
+  mobility_routine_exercises         32 rows
+  muscles                            41 rows
+  muscle_groups                      14 rows
+  muscle_parts                       25 rows
+  muscle_relations                   48 rows
+  rehabilitation_exercises           50 rows
+  rehabilitation_programs             7 rows
+  users                               2 rows
+  workout_plans                       0 rows
+  workout_plan_days                   0 rows
+  workout_plan_exercises              0 rows
+  workout_programs                    8 rows
+  workout_program_days               32 rows
+  workout_program_exercises         189 rows
+  workout_sessions                    0 rows
+------------------------------------------------------------
+Prepared statement : SELECT ... WHERE slug = ?  ->  Biceps Brachii / ذات الرأسين العضدية
+RESULT: PASS
